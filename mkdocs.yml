@@ -1,0 +1,12 @@
+site_name: Exhaust Gas Scrubber Guide
+site_description: A practical guide to exhaust gas scrubber sizing for laboratory and semiconductor exhaust.
+theme:
+  name: readthedocs
+nav:
+  - Home: index.md
+
+
+
+
+
+
