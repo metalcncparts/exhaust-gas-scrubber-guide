@@ -1,3 +1,8 @@
+# fly.toml app configuration file generated for exhaust-gas-scrubber-guide on 2026-12-22T01:43:22Z
+#
+# See https://docs.fly.io/reference/configuration for information about how to use this file.
+#
+
 app = 'exhaust-gas-scrubber-guide'
 primary_region = 'sin'
 
